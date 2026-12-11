@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1914" />
+      <stop offset="100%" stop-color="#080808" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" />
+  <path d="M80 230C120 110 280 110 320 230" stroke="#1ED760" stroke-width="3" stroke-opacity="0.85" />
+  <path d="M105 230C135 145 265 145 295 230" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.4" />
+  <path d="M135 230C155 180 245 180 265 230" stroke="#1ED760" stroke-width="2" stroke-opacity="0.55" />
+  <text x="28" y="344" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">Chaconne BWV 1004</text>
+  <text x="28" y="370" fill="#1ED760" font-family="sans-serif" font-size="14" font-weight="600" letter-spacing="1.5">J. S. BACH · VIOLÍN SOLO</text>
+</svg>

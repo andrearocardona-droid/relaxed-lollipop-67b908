@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C1726" />
+      <stop offset="60%" stop-color="#0D1F18" />
+      <stop offset="100%" stop-color="#070707" />
+    </linearGradient>
+    <radialGradient id="moon" cx="50%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#1ED760" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#1ED760" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" />
+  <circle cx="200" cy="145" r="140" fill="url(#moon)" />
+  <circle cx="200" cy="145" r="56" stroke="#1ED760" stroke-width="2" stroke-opacity="0.85" />
+  <path d="M214 96C188 102 172 128 178 154C183 177 204 191 226 190C202 199 175 186 165 160C154 132 170 100 200 94C205 93 210 94 214 96Z" fill="#1ED760" fill-opacity="0.9" />
+  <path d="M60 270C110 245 155 295 205 268C255 241 295 288 340 264" stroke="#1ED760" stroke-width="2.5" stroke-opacity="0.55" stroke-linecap="round" />
+  <text x="28" y="344" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">Clair de Lune</text>
+  <text x="28" y="370" fill="#1ED760" font-family="sans-serif" font-size="14" font-weight="600" letter-spacing="1.5">CLAUDE DEBUSSY · PIANO</text>
+</svg>

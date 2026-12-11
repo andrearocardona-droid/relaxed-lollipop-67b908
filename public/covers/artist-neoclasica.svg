@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E2218" />
+      <stop offset="100%" stop-color="#070707" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" />
+  <circle cx="200" cy="180" r="95" stroke="#1ED760" stroke-width="2.5" stroke-opacity="0.7" />
+  <path d="M168 125V212C168 228 152 238 138 232C124 226 126 205 144 202C152 200 160 203 168 208V125L248 106V195C248 211 232 221 218 215C204 209 206 188 224 185C232 183 240 186 248 191" stroke="#1ED760" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="28" y="344" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">Neoclásica</text>
+  <text x="28" y="370" fill="#1ED760" font-family="sans-serif" font-size="14" font-weight="600" letter-spacing="1.5">PIANO · VIOLÍN · FOCUS</text>
+</svg>

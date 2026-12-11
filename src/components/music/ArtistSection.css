@@ -1,0 +1,111 @@
+.artist-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, var(--bg-surface) 100%);
+  border: 1px solid var(--border-subtle);
+}
+
+.artist-section__banner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.artist-section__portrait-wrap {
+  width: 100%;
+  max-width: 210px;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-accent);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+}
+
+.artist-section__portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.artist-section__info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.artist-section__eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-primary);
+}
+
+.artist-section__title {
+  font-size: clamp(1.4rem, 2.5vw, 1.95rem);
+  font-weight: 800;
+}
+
+.artist-section__bio {
+  max-width: 72ch;
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+
+.artist-section__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.artist-section__tag {
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.artist-section__official-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.artist-section__ext-link {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+
+.artist-section__ext-link:hover {
+  text-decoration: underline;
+}
+
+.artist-section__embed-box {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-accent);
+  background-color: #0b0b0b;
+}
+
+.artist-section__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 18px;
+}
+
+@media (min-width: 700px) {
+  .artist-section__banner {
+    grid-template-columns: 200px 1fr;
+    gap: 26px;
+  }
+}

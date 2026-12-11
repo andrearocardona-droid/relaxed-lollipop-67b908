@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10212B" />
+      <stop offset="100%" stop-color="#080808" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" />
+  <path d="M120 70L120 275M173 70L173 275M226 70L226 275M279 70L279 275" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2" />
+  <path d="M70 190C115 120 165 235 215 160C255 100 300 185 335 145" stroke="#1ED760" stroke-width="4" stroke-linecap="round" />
+  <circle cx="200" cy="170" r="14" fill="#1ED760" />
+  <text x="28" y="344" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">Invierno · Largo</text>
+  <text x="28" y="370" fill="#1ED760" font-family="sans-serif" font-size="14" font-weight="600" letter-spacing="1.5">ANTONIO VIVALDI · VIOLÍN</text>
+</svg>

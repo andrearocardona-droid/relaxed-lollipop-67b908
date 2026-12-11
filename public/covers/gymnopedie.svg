@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111C16" />
+      <stop offset="100%" stop-color="#080808" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" />
+  <circle cx="200" cy="175" r="106" stroke="#1ED760" stroke-opacity="0.25" stroke-width="2" />
+  <circle cx="200" cy="175" r="76" stroke="#1ED760" stroke-opacity="0.55" stroke-width="2" />
+  <circle cx="200" cy="175" r="46" stroke="#1ED760" stroke-width="2.5" />
+  <circle cx="200" cy="175" r="12" fill="#1ED760" />
+  <text x="28" y="344" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">Gymnopédie No. 1</text>
+  <text x="28" y="370" fill="#1ED760" font-family="sans-serif" font-size="14" font-weight="600" letter-spacing="1.5">ERIK SATIE · ESTUDIAR</text>
+</svg>
